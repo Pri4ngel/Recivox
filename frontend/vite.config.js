@@ -7,7 +7,7 @@ export default defineConfig({
   // O Express continua servindo a pasta public. O build React é publicado nela.
   // Não limpamos a pasta para preservar quaisquer arquivos estáticos existentes.
   build: {
-    outDir: path.resolve(__dirname, '../public'),
+    outDir: 'dist',
     emptyOutDir: false,
     assetsDir: 'assets'
   },
